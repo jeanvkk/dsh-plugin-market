@@ -1,6 +1,6 @@
 {
   "name": "@jeanvkk/dsh-prompt-optimizer",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Adds a one-click prompt optimizer to the DeepSeek Harness composer.",
   "type": "module",

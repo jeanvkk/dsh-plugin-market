@@ -2,6 +2,11 @@
 
 Adds a small **优化 / Optimize** button to the right side of the DeepSeek Harness composer toolbar, immediately before the model selector. This is the GitHub-distributed build, installed from the DSH plugin market.
 
+## Changelog
+
+- **1.0.1** — Marketplace update-path verification release.
+- **1.0.0** — Initial GitHub-distributed release with prompt rewrite, localized errors, 16,000-character limit, and one-click restore.
+
 ## Use
 
 1. Type a draft prompt (for example, “帮我写个函数，读 Excel 并汇总异常”).
