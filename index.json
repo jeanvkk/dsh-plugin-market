@@ -60,12 +60,12 @@
       },
       "versions": [
         {
-          "version": "1.0.0",
-          "publishTimestamp": 1797521815,
+          "version": "1.0.1",
+          "publishTimestamp": 1797522277,
           "source": {
             "type": "git",
             "url": "https://github.com/jeanvkk/dsh-plugin-market",
-            "commit": "1aea865694ecc001b76172deee719964c602c7d6",
+            "commit": "8543ebfc88558f61d3fa443973369973500f2423",
             "path": "plugins/dsh-prompt-optimizer"
           },
           "engines": {
