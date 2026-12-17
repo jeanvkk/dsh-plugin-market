@@ -62,7 +62,7 @@ dsh-plugin-market/
       "name": "@jeanvkk/dsh-prompt-optimizer",
       "title": { "en": "Prompt optimizer", "zh": "提示词优化" },
       "description": { "en": "One-click prompt rewrite in the composer.", "zh": "一键优化提示词。" },
-      "icon": "https://raw.githubusercontent.com/jeanvkk/dsh-plugin-market/main/icons/prompt-optimizer.svg",
+      "icon": "data:image/svg+xml;base64,PHN2Zy...",
       "versions": [
         {
           "version": "1.0.0",
@@ -81,7 +81,7 @@ dsh-plugin-market/
 }
 ```
 
-`index.json` 由脚本生成，不要手改。`market.json` 是发布者维护的源文件；脚本会从对应插件的 `package.json` 读取包名、版本、摘要和 `engines.dsh`，并从 Git 历史取最后修改该插件目录的提交与其时间。Git 索引源的图标必须是绝对 HTTPS URL 或 `data:` URL，不能使用相对路径。
+`index.json` 由脚本生成，不要手改。`market.json` 是发布者维护的源文件；脚本会从对应插件的 `package.json` 读取包名、版本、摘要和 `engines.dsh`，并从 Git 历史取最后修改该插件目录的提交与其时间。Git 索引源的图标必须是绝对 HTTPS URL 或 `data:` URL，不能使用相对路径；在 `market.json` 中用 `iconFile` 指向仓库内图标，脚本会把它内联为 `data:` URL，避免浏览器再向第三方主机请求图标。
 
 ## 发布一个新版本
 

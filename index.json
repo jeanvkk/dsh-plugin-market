@@ -45,7 +45,7 @@
         "zh": "在输入框中一键优化提示词，并保留 10 秒“还原原文”。"
       },
       "author": "jeanvkk",
-      "icon": "https://raw.githubusercontent.com/jeanvkk/dsh-plugin-market/main/icons/prompt-optimizer.svg",
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiBmaWxsPSJub25lIj4KICA8cGF0aCBkPSJNMTMuNSA2LjVjLjQ1IDQuODcgMy4xMyA3LjU1IDggOC00Ljg3LjQ1LTcuNTUgMy4xMy04IDgtLjQ1LTQuODctMy4xMy03LjU1LTgtOCA0Ljg3LS40NSA3LjU1LTMuMTMgOC04WiIgZmlsbD0iIzUwNzlEOCIvPgogIDxwYXRoIGQ9Ik0yNiAxNi41Yy4yNyAyLjg0IDEuODYgNC40MyA0LjcgNC43LTIuODQuMjctNC40MyAxLjg2LTQuNyA0LjctLjI3LTIuODQtMS44Ni00LjQzLTQuNy00LjcgMi44NC0uMjcgNC40My0xLjg2IDQuNy00LjdaIiBmaWxsPSIjRTU5QTUyIi8+CiAgPGNpcmNsZSBjeD0iMjcuNSIgY3k9IjgiIHI9IjIuNSIgZmlsbD0iIzY5QTY5OCIvPgo8L3N2Zz4K",
       "homepage": "https://github.com/jeanvkk/dsh-plugin-market/tree/main/plugins/dsh-prompt-optimizer",
       "repository": {
         "url": "https://github.com/jeanvkk/dsh-plugin-market",

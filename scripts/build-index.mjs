@@ -97,10 +97,16 @@ for (const item of config.plugins ?? []) {
   if (typeof pkg.engines?.dsh !== 'string' || !pkg.engines.dsh.trim()) {
     fail(`${pkg.name} must declare engines.dsh`)
   }
-  if (item.icon) {
+  let icon = item.icon
+  if (item.iconFile) {
+    const iconBytes = await readFile(path.join(root, item.iconFile))
+    const iconType = item.iconFile.toLowerCase().endsWith('.svg') ? 'image/svg+xml' : 'application/octet-stream'
+    icon = `data:${iconType};base64,${iconBytes.toString('base64')}`
+  }
+  if (icon) {
     // A Git index source requires an absolute HTTPS icon URL or a data: URL.
-    if (!/^(?:https:\/\/|data:)/.test(item.icon)) {
-      fail(`icon for ${pkg.name} must be an absolute https: URL or a data: URL in a Git index: ${item.icon}`)
+    if (!/^(?:https:\/\/|data:)/.test(icon)) {
+      fail(`icon for ${pkg.name} must be an absolute https: URL or a data: URL in a Git index: ${icon}`)
     }
   }
   if (item.category && !Object.hasOwn(categories, item.category)) fail(`unknown category: ${item.category}`)
@@ -130,7 +136,7 @@ for (const item of config.plugins ?? []) {
     description: item.description,
     author: item.author ?? 'jeanvkk',
   }
-  if (item.icon) entry.icon = item.icon
+  if (icon) entry.icon = icon
   if (item.homepage) entry.homepage = item.homepage
   if (item.repository) entry.repository = item.repository
   if (item.category || item.labels || item.sortKeys) {
