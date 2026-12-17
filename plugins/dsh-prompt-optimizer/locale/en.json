@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Prompt optimizer",
+    "description": "Adds an Optimize prompt button before the model selector in the composer. Clicking it asks the current session's model to rewrite the draft for clarity and structure, then replaces the draft only if it was not edited during the request. A Restore original action appears beside it for 10 seconds so the previous draft can be recovered. Each click makes one extra model request and nothing is added to the conversation. Inline @ references, drafts over 16,000 characters, and busy or empty states disable the button; image and file attachments stay untouched."
+  }
+}

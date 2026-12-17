@@ -1,0 +1,60 @@
+{
+  "repositoryUrl": "https://github.com/jeanvkk/dsh-plugin-market",
+  "title": {
+    "en": "jeanvkk's DSH plugin market",
+    "zh": "jeanvkk 的 DSH 插件市场"
+  },
+  "description": {
+    "en": "Installable plugins for DeepSeek Harness, published from GitHub and updated from the Discover tab.",
+    "zh": "由 GitHub 发布、可在 DSH 的“发现”页直接安装和更新的插件集合。"
+  },
+  "metadata": {
+    "categories": {
+      "productivity": {
+        "title": {
+          "en": "Productivity",
+          "zh": "效率工具"
+        }
+      }
+    },
+    "labels": {
+      "interface": {
+        "title": {
+          "en": "Interface",
+          "zh": "界面增强"
+        }
+      },
+      "prompting": {
+        "title": {
+          "en": "Prompting",
+          "zh": "提示词"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "folder": "plugins/dsh-prompt-optimizer",
+      "title": {
+        "en": "Prompt optimizer",
+        "zh": "提示词优化"
+      },
+      "description": {
+        "en": "One-click prompt rewrite in the composer, with a short undo action.",
+        "zh": "在输入框中一键优化提示词，并保留 10 秒“还原原文”。"
+      },
+      "icon": "icons/prompt-optimizer.svg",
+      "author": "jeanvkk",
+      "homepage": "https://github.com/jeanvkk/dsh-plugin-market/tree/main/plugins/dsh-prompt-optimizer",
+      "repository": {
+        "url": "https://github.com/jeanvkk/dsh-plugin-market",
+        "directory": "plugins/dsh-prompt-optimizer"
+      },
+      "category": "productivity",
+      "labels": [
+        "interface",
+        "prompting"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "dsh-plugin-market",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A self-hosted DSH plugin market index and release tooling.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build-index": "node scripts/build-index.mjs",
+    "check-index": "node scripts/build-index.mjs --check"
+  }
+}
