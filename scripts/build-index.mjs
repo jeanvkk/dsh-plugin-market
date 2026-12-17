@@ -97,7 +97,12 @@ for (const item of config.plugins ?? []) {
   if (typeof pkg.engines?.dsh !== 'string' || !pkg.engines.dsh.trim()) {
     fail(`${pkg.name} must declare engines.dsh`)
   }
-  if (item.icon && !(await exists(path.join(root, item.icon)))) fail(`missing icon: ${item.icon}`)
+  if (item.icon) {
+    // A Git index source requires an absolute HTTPS icon URL or a data: URL.
+    if (!/^(?:https:\/\/|data:)/.test(item.icon)) {
+      fail(`icon for ${pkg.name} must be an absolute https: URL or a data: URL in a Git index: ${item.icon}`)
+    }
+  }
   if (item.category && !Object.hasOwn(categories, item.category)) fail(`unknown category: ${item.category}`)
   for (const label of item.labels ?? []) if (!Object.hasOwn(labels, label)) fail(`unknown label: ${label}`)
   for (const sortKey of Object.keys(item.sortKeys ?? {})) {

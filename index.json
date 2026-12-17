@@ -45,7 +45,7 @@
         "zh": "在输入框中一键优化提示词，并保留 10 秒“还原原文”。"
       },
       "author": "jeanvkk",
-      "icon": "icons/prompt-optimizer.svg",
+      "icon": "https://raw.githubusercontent.com/jeanvkk/dsh-plugin-market/main/icons/prompt-optimizer.svg",
       "homepage": "https://github.com/jeanvkk/dsh-plugin-market/tree/main/plugins/dsh-prompt-optimizer",
       "repository": {
         "url": "https://github.com/jeanvkk/dsh-plugin-market",
