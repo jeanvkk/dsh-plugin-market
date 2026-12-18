@@ -64,7 +64,7 @@
           "publishTimestamp": 1797522277,
           "source": {
             "type": "git",
-            "url": "https://github.com/jeanvkk/dsh-plugin-market",
+            "url": "https://gh-proxy.com/https://github.com/jeanvkk/dsh-plugin-market",
             "commit": "8543ebfc88558f61d3fa443973369973500f2423",
             "path": "plugins/dsh-prompt-optimizer"
           },
