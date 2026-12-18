@@ -67,6 +67,10 @@ const repoUrl = String(config.repositoryUrl || '').replace(/\/+$/, '')
 if (!/^https:\/\/github\.com\/[^/]+\/[^/]+$/.test(repoUrl)) {
   fail('market.json repositoryUrl must be an https://github.com/<owner>/<repo> URL')
 }
+const sourceUrl = String(config.sourceUrl || repoUrl).replace(/\/+$/, '')
+if (!/^https:\/\/[^/\s]+\//.test(sourceUrl)) {
+  fail('market.json sourceUrl must be an https URL')
+}
 requireLocalizedText(config.title, 'title')
 requireLocalizedText(config.description, 'description')
 
@@ -150,7 +154,7 @@ for (const item of config.plugins ?? []) {
     publishTimestamp,
     source: {
       type: 'git',
-      url: repoUrl,
+      url: sourceUrl,
       commit,
       path: folder,
     },
