@@ -15,17 +15,19 @@
 手动添加 Git 索引源时，使用：
 
 ```text
-git+https://gh-proxy.com/https://github.com/jeanvkk/dsh-plugin-market.git
+git+https://gh-proxy.com/https:/github.com/jeanvkk/dsh-plugin-market.git
 ```
 
 镜像站是 **https://gh-proxy.com/**。上面的地址把原始仓库
 `https://github.com/jeanvkk/dsh-plugin-market` 作为路径传给镜像；
 索引中的每个 Git 版本也会把 `source.url` 写成镜像地址，因此 `pnpm`/Git 安装插件时不会直连 GitHub。
+这里使用 `https:/`（单斜杠）是刻意为之：DSH 校验 Git 来源 URL 时要求路径是普通仓库分段，
+而 gh-proxy 同样接受单斜杠写法。
 
 也可以使用镜像的纯 JSON 地址（无需 Git 读取索引）：
 
 ```text
-https://gh-proxy.com/https://raw.githubusercontent.com/jeanvkk/dsh-plugin-market/main/index.json
+https://gh-proxy.com/https:/raw.githubusercontent.com/jeanvkk/dsh-plugin-market/main/index.json
 ```
 
 原始上游仍是 `https://github.com/jeanvkk/dsh-plugin-market`；发布时先推送到 GitHub，再由镜像转取。镜像站是第三方服务，可用性可能变化；若需要更换，修改 [market.json](market.json) 的 `sourceUrl` 并重新生成索引即可。
